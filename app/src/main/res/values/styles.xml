@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Termica" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#110E16</item>
+        <item name="android:colorAccent">#FFC393</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+    <string name="app_name">Térmica</string>
+</resources>

@@ -1,0 +1,21 @@
+plugins {
+    id 'com.android.application' version '9.5.0'
+}
+
+android {
+    namespace 'local.termica.wear'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'local.termica.wear'
+        minSdk 36
+        targetSdk 36
+        versionCode 4
+        versionName '1.2.1'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
