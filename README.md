@@ -150,8 +150,10 @@ Para actualizar una instalación existente, utiliza un APK firmado con su misma 
 
 ## CI y revisión
 
-[GitHub Actions](https://github.com/merastarchaser/Termica/actions) compila debug y release, ejecuta Android Lint y valida los enlaces y las ocho screenshots. Cada pull request contra `main` debe pasar **Android verification** y **Documentation verification** y contar con la aprobación de **@merastarchaser**, único CODEOWNER.
+[GitHub Actions](https://github.com/merastarchaser/Termica/actions) compila debug y release, ejecuta Android Lint y valida los enlaces y las ocho screenshots. Todos los PR contra `main`, incluidos los del propietario, deben pasar **Android verification** y **Documentation verification** con la rama actualizada.
 
-La política se aplica al administrador y bloquea force-push, eliminación de `main` y aprobaciones obsoletas. GitHub impide aprobar un PR propio, de modo que los PR del propietario también quedan sujetos a esa limitación.
+**@merastarchaser** es el único CODEOWNER. Las demás cuentas necesitan su aprobación. El propietario tiene una excepción de revisión limitada a fusiones mediante PR y puede fusionar sus propios PR sin autoaprobarlos. GitHub aplica esa excepción a quien fusiona, por lo que el propietario también puede decidir omitir la revisión formal de un PR ajeno. El CI sigue siendo obligatorio para todos.
+
+La protección bloquea los cambios directos a `main`, el force-push y la eliminación, y exige resolver las conversaciones e historial lineal.
 
 Consulta [CONTRIBUTING.md](CONTRIBUTING.md) para el flujo de contribución, la política de revisión y los artefactos del CI.

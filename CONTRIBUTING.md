@@ -13,9 +13,11 @@ Las capturas de pantalla deben mostrar la interfaz de la versión correspondient
 
 ## Revisión de main
 
-`@merastarchaser` es el único CODEOWNER de todos los archivos. La protección de `main` exige una aprobación de CODEOWNER, invalida aprobaciones si cambia el código y exige que pasen **Android verification** y **Documentation verification** con la rama actualizada. También exige resolver las conversaciones, mantiene historial lineal y bloquea force-push y eliminación. Las reglas se aplican al administrador.
+`@merastarchaser` es el único CODEOWNER de todos los archivos. La regla **Main owner review** exige una aprobación del CODEOWNER e invalida aprobaciones cuando cambia el código. Tu usuario tiene una excepción de revisión limitada a fusiones mediante PR, que permite fusionar tus propios PR sin autoaprobarlos.
 
-GitHub permite que otras personas comenten o revisen un PR, pero sus aprobaciones no sustituyen la aprobación obligatoria de `@merastarchaser`. GitHub impide aprobar un PR propio. Un PR creado por el único CODEOWNER quedará bloqueado por esta política hasta que el propietario ajuste explícitamente la regla o el flujo de contribución. [Documentación de revisión de GitHub](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/approving-a-pull-request-with-required-reviews)
+La protección general de `main` se aplica también al propietario. Todo cambio debe llegar mediante un PR, con la rama actualizada y **Android verification** y **Documentation verification** aprobados. También exige resolver conversaciones, mantiene historial lineal y bloquea force-push y eliminación.
+
+GitHub aplica la excepción de revisión según la persona que fusiona. Por eso `@merastarchaser` también puede decidir omitir la revisión formal de un PR ajeno. Las demás cuentas necesitan la aprobación de `@merastarchaser`. La excepción cubre únicamente la revisión y el CI sigue siendo obligatorio para todos. [Reglas y excepciones de GitHub](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/creating-rulesets-for-a-repository)
 
 ## CI
 
